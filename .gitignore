@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data (from Kaggle, see README)
+data/
+*.duckdb
+*.parquet
